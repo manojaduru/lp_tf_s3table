@@ -1,5 +1,5 @@
-#aws_access_key  = "ASIAZTFEN62FVKCIKSLX"
-#aws_secret_key  = "yrpGK+ny0s7+n6OgjVIDR8a/f0K2crVbwCRJm/i1"
+#aws_access_key  = ""
+#aws_secret_key  = ""
 namespace       = "test_db"
 table_name      = "customer"
 
